@@ -15,8 +15,8 @@ S. No. Component Quantity 1 STM32 development board 1 2 Push button 1 3 LED 1 4 
 8. Read the button state at pin PC13 using HAL_GPIO_ReadPin().
 9. Check if the button is pressed (active LOW: GPIO_PIN_RESET): 
 If Pressed: Check if (HAL_GetTick() - last_toggle_time) >= blink_interval_ms. If the condition is met, update last_toggle_time = HAL_GetTick() and toggle the LED state (HAL_GPIO_TogglePin()). If Released (GPIO_PIN_SET): Force the LED OFF immediately (HAL_GPIO_WritePin() to RESET).
-10. Repeat from Step 8 continuously.
-11. Stop (program loop runs indefinitely).
+ 10. Repeat from Step 8 continuously.
+ 11. Stop (program loop runs indefinitely).
 
 ## program
 ```/* USER CODE BEGIN Header */
